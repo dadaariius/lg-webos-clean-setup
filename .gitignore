@@ -1,0 +1,44 @@
+# Client keys, pairing material, and other local secrets
+.tv-client-key
+*.client-key
+client-key*
+.lgtv-key.json
+ssap-key.json
+*.pem
+*.key
+id_rsa
+id_rsa.*
+id_ed25519
+id_ed25519.*
+
+# Layout backups and local inventory dumps
+backups/
+*.layout.bak
+layout-backup*.json
+apps-inventory*.json
+
+# Logs
+*.log
+logs/
+
+# Virtualenvs
+.venv/
+venv/
+env/
+
+# Local environment files
+.env
+.env.*
+
+# Downloaded installer binaries and checksum files
+/cytv
+/downloads/
+SHA256SUMS
+cytv-linux-x64
+cytv-macos-arm64
+cytv-macos-x64
+cytv-windows-x64.exe
+
+# Python cache
+__pycache__/
+*.pyc
